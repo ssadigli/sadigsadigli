@@ -1,0 +1,26 @@
+{
+    "export": {},
+    "components": {
+        "comp-mb7ogqrp": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mf9tq7ji",
+                "name": "Masters"
+            }
+        },
+        "comp-kbgakxmn": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mf9tpzk2",
+                "name": "Masters"
+            }
+        },
+        "comp-mv6f7ikg": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mv6f7jy7",
+                "name": "Section"
+            }
+        }
+    }
+}

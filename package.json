@@ -1,0 +1,25 @@
+{
+  "name": "wix-exported-site",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "yarn@4.17.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspace @site/site-app run dev",
+    "build": "yarn workspace @site/site-app run build",
+    "start": "yarn workspace @site/site-app run start",
+    "tsc": "origami-tsc",
+    "lint": "origami-lint",
+    "postinstall": "node scripts/sync-origami-skills.mjs"
+  },
+  "devDependencies": {
+    "@site/site-app": "workspace:*",
+    "@wix/origami-cli-commands": "^2.0.0",
+    "@wix/origami-lint": "^1.37.7"
+  },
+  "resolutions": {
+    "debug": "4.4.3"
+  }
+}

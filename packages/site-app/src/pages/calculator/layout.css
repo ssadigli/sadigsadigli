@@ -1,0 +1,421 @@
+.pgcalculator {
+    --spx-ref-width: 1265;
+    --spx-resolver-type: scale;
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0px, 1fr);
+    grid-template-rows: auto auto auto;
+    overflow-x: clip;
+    overflow-y: clip;
+    --spx-stopper-max: var(--scaling_stopper_max, 9999px)
+}
+.comp-mb7ogqrp {
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    padding-top: --spx(0);
+    padding-bottom: --spx(0);
+    padding-left: --spx(0);
+    padding-right: --spx(0)
+}
+.comp-kbgakxmn {
+    --spx-ref-width: 1265;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    padding-top: --spx(0);
+    padding-bottom: --spx(0);
+    padding-left: --spx(0);
+    padding-right: --spx(0)
+}
+.comp-muxt9fxx {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.ca-sec {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-sec-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    min-height: 0px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: auto auto;
+        row-gap: --spx(16);
+        column-gap: --spx(16);
+        padding-top: --spx(48);
+        padding-bottom: --spx(80);
+        padding-left: --spx(120);
+        padding-right: --spx(120);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.ca-sec-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.ca-head {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-head-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.ca-head-badge {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.ca-head-h {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(10);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.ca-head-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.ca-calc {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-calc-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.ca-calc-widget {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+@media (--variants-mqxfr2bo1) {
+.ca-sec {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-sec-ic {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: 100%;
+    min-height: 0px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: auto auto;
+        row-gap: 16px;
+        column-gap: 16px;
+        padding-top: 24px;
+        padding-bottom: 40px;
+        padding-left: 20px;
+        padding-right: 20px;
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.ca-sec-bg {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.ca-head {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-head-ic {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    min-width: 0px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+        padding-right: 0px
+    }
+}
+.ca-head-badge {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    margin-left: 0px;
+    margin-right: 0px
+}
+.ca-head-h {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    margin-right: 0px
+}
+.ca-head-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px
+}
+.ca-calc {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    position: relative
+}
+.ca-calc-ic {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    min-width: 0px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+        padding-right: 0px
+    }
+}
+.ca-calc-widget {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: 0px;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px
+}
+}

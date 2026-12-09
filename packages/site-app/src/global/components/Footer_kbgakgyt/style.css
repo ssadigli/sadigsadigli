@@ -1,0 +1,23 @@
+.comp-mu1b192l {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: center;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    mix-blend-mode: normal
+}
+.comp-mdr17w8k {
+    --spx-ref-width: 1265;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none
+}
+@media (--variants-mqxfr2bo1) {
+    .comp-mu1b192l {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+}

@@ -1,0 +1,378 @@
+.comp-mv6f7iku2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none;
+    --backgroundColorOpacity: 1
+}
+.hm-hero-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.hm-hero-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.hm-hero-badge {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-6-text-decoration);
+    color: var(--wst-heading-6-color);
+    text-align: start;
+    font: var(--wst-heading-6-font);
+    letter-spacing: var(--wst-heading-6-letter-spacing)
+}
+.hm-hero-h1 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-1-text-decoration);
+    color: var(--wst-heading-1-color);
+    text-align: start;
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing)
+}
+.hm-hero-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: start;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.hm-hero-b1 {
+    @apply --button-primary;
+    --preset: baseButton
+}
+.hm-hero-b1 .label {
+    @apply --button-primary-label
+}
+.hm-hero-b2 {
+    @apply --button-secondary;
+    --preset: baseButton
+}
+.hm-hero-b2 .label {
+    @apply --button-secondary-label
+}
+.hm-stats-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.hm-stats-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.hm-stats-t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-heading-3-color);
+    text-align: start;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.hm-stats-s {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.hm-stats-n1 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: start;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.hm-stats-l1 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.hm-stats-n2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: start;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.hm-stats-l2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.hm-c1-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.hm-c1-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.hm-c1-t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-heading-3-color);
+    text-align: start;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.hm-c1-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.hm-c2-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.hm-c2-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.hm-c2-t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-heading-3-color);
+    text-align: start;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.hm-c2-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.hm-c3-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.hm-c3-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.hm-c3-t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-heading-3-color);
+    text-align: start;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.hm-c3-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+@media (--variants-mqxfr2bo1) {
+.hm-hero-badge {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-hero-h1 {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-hero-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-t {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-s {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-n1 {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-l1 {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-n2 {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-stats-l2 {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c1-t {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c1-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c2-t {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c2-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c3-t {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.hm-c3-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+}

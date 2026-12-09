@@ -1,0 +1,35 @@
+{
+  "name": "@site/site-code",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wix dev",
+    "build": "wix build",
+    "wix": "wix",
+    "generate": "wix generate",
+    "env": "wix env pull"
+  },
+  "dependencies": {
+    "@wix/react-component-schema": "^1.12.0",
+    "@wix/react-component-utils": "^1.17.0",
+    "@wix/wix-code-diagnostics-plugin": "^1.1.9",
+    "clsx": "^2.1.1",
+    "deepmerge-ts": "^8.0.2",
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@wix/cli": "^1.2.22",
+    "@wix/custom-extensions": "^1.0.14",
+    "@wix/editor-react-types": "^1.0.111",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "private": true,
+  "exports": {
+    "./CalcLink": "./src/extensions/site/components/calc-link/component.tsx",
+    "./PriceCalculator": "./src/extensions/site/components/price-calculator/component.tsx",
+    "./ThemeToggle": "./src/extensions/site/components/theme-toggle/component.tsx"
+  }
+}

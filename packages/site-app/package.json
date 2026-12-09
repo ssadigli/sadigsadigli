@@ -1,0 +1,47 @@
+{
+  "name": "@site/site-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "origami-site-express dev",
+    "build": "origami-site-express build",
+    "start": "origami-site-express start",
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@origami-wrappers/FormsPlatform": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/c435f412-d571-4c48-aada-ddf65a4a56b4/components.tgz?revision=1c2322fd72966849&wrapperRevision=35",
+    "@origami-wrappers/WixCMS": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/e593b0bd-b783-45b8-97c2-873d42aacaf4/components.tgz?revision=19c965c0159a26fd&wrapperRevision=35",
+    "@origami-wrappers/viewer_core_services": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/1a711f05-2040-47df-a9f0-4f9cddb4c3c6/components.tgz?revision=99264faf189dad4e&wrapperRevision=35",
+    "@origami-wrappers/wixEditorElements": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/6a30caff-5dc3-4e4c-ba70-19db988f5830/components.tgz?revision=e9fdb907cd3bae72&wrapperRevision=35",
+    "@origami-wrappers/wixGalleriesElements": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/b2e8b4cb-1799-4b3c-bace-d55b503f7334/components.tgz?revision=2d3b336578b8146c&wrapperRevision=35",
+    "@origami-wrappers/wixSystemElements": "https://viewer-apps.parastorage.com/_api/component-wrapper-server/v1/app/88110a9d-ba44-450e-bcf9-17058af00b76/components.tgz?revision=54712c6b2743fa7a&wrapperRevision=35",
+    "@site/site-code": "1.0.0",
+    "@wix/origami-auth": "^1.1.2",
+    "@wix/origami-runtime": ">=0.20.14",
+    "@wix/origami-services": "^1.5.8",
+    "@wix/origami-site": "^1.0.0",
+    "@wix/origami-site-express": "^1.1.17",
+    "@wix/origami-system-components": "^1.0.0",
+    "@wix/sdk": "^1.21.20",
+    "@wix/services-manager": "^1.0.7",
+    "@wix/services-manager-react": "^1.0.8",
+    "@wix/site-service-interactions": "^1.0.45",
+    "@wix/thunderbolt-common-css": "^1.20.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@wix/origami-skills": "^1.33.0",
+    "typescript": "^5.8.3",
+    "vite": "^8.1.0"
+  },
+  "origami": {
+    "adapter": "@wix/origami-site-express",
+    "layout": 2
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

@@ -1,0 +1,165 @@
+.ct-sec-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none;
+    --backgroundColorOpacity: 1
+}
+.ct-main-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.ct-main-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.ct-main-h {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-2-text-decoration);
+    color: var(--wst-heading-2-color);
+    text-align: start;
+    font: var(--wst-heading-2-font);
+    letter-spacing: var(--wst-heading-2-letter-spacing)
+}
+.ct-main-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: start;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.ct-main-b1 {
+    @apply --button-primary;
+    --preset: baseButton
+}
+.ct-main-b1 .label {
+    @apply --button-primary-label
+}
+.ct-main-b2 {
+    @apply --button-secondary;
+    --preset: baseButton
+}
+.ct-main-b2 .label {
+    @apply --button-secondary-label
+}
+.ct-info-ic {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: var(--wst-box-primary-border-bottom-style);
+    --backdropFilter: var(--wst-box-primary-backdrop-filter);
+    --borderBottomWidth: var(--wst-box-primary-border-bottom-width);
+    --borderBottomColor: var(--wst-box-primary-border-bottom-color);
+    --borderStartEndRadius: var(--wst-box-primary-border-top-right-radius);
+    --boxShadow: var(--wst-box-primary-box-shadow);
+    --borderInlineEndWidth: var(--wst-box-primary-border-right-width);
+    --borderTopWidth: var(--wst-box-primary-border-top-width);
+    --borderInlineStartColor: var(--wst-box-primary-border-left-color);
+    --borderStartStartRadius: var(--wst-box-primary-border-top-left-radius);
+    --borderInlineStartWidth: var(--wst-box-primary-border-left-width);
+    --borderTopStyle: var(--wst-box-primary-border-top-style);
+    --borderEndStartRadius: var(--wst-box-primary-border-bottom-left-radius);
+    --borderInlineStartStyle: var(--wst-box-primary-border-left-style);
+    --borderInlineEndStyle: var(--wst-box-primary-border-right-style);
+    --borderInlineEndColor: var(--wst-box-primary-border-right-color);
+    --borderTopColor: var(--wst-box-primary-border-top-color);
+    --borderEndEndRadius: var(--wst-box-primary-border-bottom-right-radius)
+}
+.ct-info-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-box-primary-background-color);
+    --backgroundImage: var(--wst-box-primary-background-image);
+    --backgroundColorOpacity: var(--wst-box-primary-background-color-opacity)
+}
+.ct-info-t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-heading-3-color);
+    text-align: start;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.ct-info-e {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.ct-info-w {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+.ct-info-m {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-3-text-decoration);
+    color: var(--wst-paragraph-3-color);
+    text-align: start;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing)
+}
+@media (--variants-mqxfr2bo1) {
+.ct-main-h {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ct-main-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ct-info-t {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ct-info-e {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ct-info-w {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ct-info-m {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+}

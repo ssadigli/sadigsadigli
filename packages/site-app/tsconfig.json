@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    // DM writes a shared component's Structure untyped (its props are implicit anys), and TypeScript 6 is strict by default.
+    "strict": false,
+    "jsx": "react-jsx",
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    // Vite resolves a src/global folder import to its _generated/index.jsx (site-framework globalImports.js)
+    "moduleSuffixes": ["/_generated/index", ""],
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    // A side-effect import that resolves to nothing is an error: a wrapper's '<package>/<component>/css' resolves to
+    // its entry for TypeScript (component-wrapper-server toAppPackageJson). On by default only from TypeScript 6.
+    "noUncheckedSideEffectImports": true,
+    "types": ["vite/client"]
+  },
+  "include": ["src"]
+}

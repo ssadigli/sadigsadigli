@@ -1,0 +1,51 @@
+.ca-sec-bg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none;
+    --backgroundColorOpacity: 1
+}
+.ca-head-badge {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-6-text-decoration);
+    color: var(--wst-heading-6-color);
+    text-align: start;
+    font: var(--wst-heading-6-font);
+    letter-spacing: var(--wst-heading-6-letter-spacing)
+}
+.ca-head-h {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-2-text-decoration);
+    color: var(--wst-heading-2-color);
+    text-align: start;
+    font: var(--wst-heading-2-font);
+    letter-spacing: var(--wst-heading-2-letter-spacing)
+}
+.ca-head-p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: start;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+@media (--variants-mqxfr2bo1) {
+.ca-head-badge {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ca-head-h {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+.ca-head-p {
+    --spx-ref-width: 375;
+    --spx-resolver-type: scale;
+    text-align: start
+}
+}

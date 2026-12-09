@@ -1,0 +1,410 @@
+.priceCalculator {
+  --pc-surface: var(--wst-shade-1-color, #14161d);
+  --pc-surface-hover: var(--wst-shade-2-color, #1b1e27);
+  --pc-field: var(--wst-base-1-color, #0b0c10);
+  --pc-border: var(--wst-shade-2-color, #2a2d38);
+  --pc-text: var(--wst-base-2-color, #f3f4f6);
+  --pc-muted: var(--wst-shade-3-color, #9ca3af);
+  --pc-accent: var(--wst-accent-1-color, #6366f1);
+  --pc-accent-soft: var(--wst-accent-4-color, rgba(99, 102, 241, 0.18));
+  --pc-success: var(--wst-system-success-color, #10b981);
+  --pc-success-soft: rgba(16, 185, 129, 0.15);
+  box-sizing: border-box;
+  width: 100%;
+  color: var(--pc-text);
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.priceCalculator *,
+.priceCalculator *::before,
+.priceCalculator *::after {
+  box-sizing: border-box;
+}
+
+.switcher {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-block-end: 24px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--pc-border);
+  border-radius: 16px;
+  background-color: var(--pc-surface);
+  color: var(--pc-text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.tab:hover {
+  border-color: var(--pc-accent);
+}
+
+.tabActive {
+  border-color: var(--pc-accent);
+  background-color: var(--pc-accent-soft);
+  box-shadow: 0 0 0 1px var(--pc-accent);
+}
+
+.tabIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--pc-border);
+  border-radius: 12px;
+  background-color: var(--pc-field);
+  font-size: 20px;
+}
+
+.tabText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tabTitle {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.tabHint {
+  color: var(--pc-muted);
+  font-size: 12px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.main {
+  padding: 24px;
+  border: 1px solid var(--pc-border);
+  border-radius: 20px;
+  background-color: var(--pc-surface);
+}
+
+.group {
+  margin-block-end: 22px;
+}
+
+.group:last-child {
+  margin-block-end: 0;
+}
+
+.groupHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block-end: 10px;
+}
+
+.groupTitle {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.groupHint {
+  margin: 0;
+  color: var(--pc-muted);
+  font-size: 12px;
+}
+
+.pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 8px;
+}
+
+.pill {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 1px solid var(--pc-border);
+  border-radius: 12px;
+  background-color: var(--pc-field);
+  color: var(--pc-text);
+  font: inherit;
+  font-size: 13px;
+  text-align: start;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.pill:hover {
+  border-color: var(--pc-accent);
+}
+
+.pillSelected {
+  border-color: var(--pc-accent);
+  background-color: var(--pc-accent-soft);
+}
+
+.pillLabel {
+  font-weight: 600;
+}
+
+.pillNote {
+  color: var(--pc-muted);
+  font-size: 11px;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 8px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--pc-border);
+  border-radius: 12px;
+  background-color: var(--pc-field);
+  font-size: 13px;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.check:hover {
+  border-color: var(--pc-accent);
+}
+
+.checkOn {
+  border-color: var(--pc-accent);
+  background-color: var(--pc-accent-soft);
+}
+
+.checkLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkLeft input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--pc-accent);
+  cursor: pointer;
+}
+
+.checkPrice {
+  color: var(--pc-muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.qtyRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--pc-border);
+  border-radius: 14px;
+  background-color: var(--pc-field);
+}
+
+.qtyInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.qtyTitle {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.qtyHint {
+  color: var(--pc-muted);
+  font-size: 12px;
+}
+
+.stepper {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--pc-border);
+  border-radius: 10px;
+  background-color: var(--pc-surface);
+}
+
+.stepBtn {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--pc-surface-hover);
+  color: var(--pc-text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.stepBtn:hover {
+  background-color: var(--pc-accent);
+  color: #ffffff;
+}
+
+.stepInput {
+  width: 44px;
+  border: none;
+  background: transparent;
+  color: var(--pc-text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  appearance: textfield;
+}
+
+.stepInput::-webkit-inner-spin-button,
+.stepInput::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.summary {
+  position: sticky;
+  inset-block-start: 16px;
+  padding: 24px;
+  border: 1px solid var(--pc-border);
+  border-radius: 20px;
+  background-color: var(--pc-surface);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  margin-block-end: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--pc-success-soft);
+  color: var(--pc-success);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.summaryTitle {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.summaryList {
+  margin: 14px 0;
+  padding: 12px 0;
+  max-height: 260px;
+  overflow-y: auto;
+  border-block: 1px solid var(--pc-border);
+  list-style: none;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+  color: var(--pc-muted);
+  font-size: 13px;
+}
+
+.summaryValue {
+  color: var(--pc-text);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.priceBox {
+  margin: 16px 0 18px;
+}
+
+.oldPrice {
+  margin-inline-end: 8px;
+  color: var(--pc-muted);
+  font-size: 15px;
+  text-decoration: line-through;
+}
+
+.finalPrice {
+  color: var(--pc-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.priceNote {
+  margin-block-start: 6px;
+  color: var(--pc-muted);
+  font-size: 12px;
+}
+
+.order {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background-color: #25d366;
+  color: #062814;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.order:hover {
+  opacity: 0.92;
+}
+
+.fallbackDirection:not([dir]) {
+  direction: var(--wix-opt-in-direction);
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .switcher {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
